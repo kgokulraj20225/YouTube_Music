@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "music-4bb0e",
+          "appId": "1:666561643869:android:f08532e862de93c6a614b4",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "music-4bb0e",
+          "configurations": {
+            "android": "1:666561643869:android:f08532e862de93c6a614b4",
+            "ios": "1:666561643869:ios:9063f30e76d211bca614b4",
+            "macos": "1:666561643869:ios:9063f30e76d211bca614b4",
+            "web": "1:666561643869:web:df71db7f82df77c3a614b4",
+            "windows": "1:666561643869:web:ee424dce29d3534aa614b4"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "y",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

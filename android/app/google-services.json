@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "666561643869",
+    "project_id": "music-4bb0e",
+    "storage_bucket": "music-4bb0e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:666561643869:android:f08532e862de93c6a614b4",
+        "android_client_info": {
+          "package_name": "com.example.youtube_music"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_GGb7nc4ylpGwXEPQHttwqgx09EydXs4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
